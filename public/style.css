@@ -1,0 +1,133 @@
+@charset "utf-8";
+/* CSS Document */
+@import url(https://fonts.googleapis.com/css?family=Courgette);
+@import url(http://fonts.googleapis.com/css?family=Roboto:400,300,100);
+@import url(http://fonts.googleapis.com/css?family=Roboto+Condensed:400,300,100);
+body {
+	font-family: serif;
+	margin:0;
+	color: #717170;
+	 background-image: url(/img/star3.gif);
+	 background-size:400px;
+}
+a {
+	text-decoration:none;
+}
+.container{
+	position:relative;
+	top:0px;
+	width: 900px;
+	height: auto;
+	margin:auto;
+}
+.header{
+	background-color:#1a1a1a;
+	width:100%;
+	position:relative;
+	top:10px;
+	border-radius:25px;
+	border: dashed 4px #ffd200;
+}
+.header h1{
+	
+	padding:17px 0 0px 0;
+	color:#ffd200;
+	position:relative;
+	top:0px;
+	margin:0;
+	text-align:center;
+	font-size:40px;
+}
+.middle{
+	text-align:center;
+	background-color:#ebede8;
+	width:100%;
+	position:relative;
+	top:40px;
+	border-radius:25px;
+	border: dashed 4px #ffd200;
+	margin-bottom:10px;
+}
+.headings {
+	width:800px;
+	position:relative;
+	left:5%;
+}
+.headings h2{
+	position:relative;
+	padding-top:5px;
+	padding-bottom:5px;
+	letter-spacing:1px;
+	font-size:35px;
+	line-height:45px;
+	background-color:#ffd200;
+}
+.header img{
+	position:relative;
+	height: 100px;
+}
+.middle{
+	padding-bottom:15px;
+}
+.middle a{
+	color:#ffffff;
+}
+.results{
+	float:left;
+	position:relative;
+	left:5px;
+	min-height:150px;
+	width:88%;
+}
+#day{
+	float:left;
+	position:relative;
+	top:0px;
+	left:35px;
+	width:50%;
+	min-height:160px;
+	}
+#night{
+	float:right;
+	position:relative;
+	top:0px;
+	left:50px;
+	width:45%;
+	min-height:160px;
+	}
+#night h2 {
+	background-color:#ffd200;
+	padding:5px 0 5px 0;
+	border:solid 2px #ffd200;
+	font-size:25px;
+	display:inline;
+	margin:0;
+}
+#day table {
+	float:right;
+	width:100%;
+	font-size:20px;
+}
+ 
+.results table, .result-by-year table {
+	border-collapse: collapse;
+	border: 2px solid #ffd200;
+	background-color: #0c162b;
+}
+.results table th, .result-by-year table th {
+	background-color: #0c162b;
+	color: #ffd200;
+	border: 1px solid #ffd200;
+	padding: 10px;
+}
+.results table td, .result-by-year table td {
+	background-color: #0c162b;
+	color: #ffd200;
+	border: 1px solid #ffd200;
+	padding: 8px;
+}
+.result-by-year table {
+	font-size:20px;
+	position:relative;
+	width:100%;
+}
